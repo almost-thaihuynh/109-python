@@ -73,3 +73,13 @@ print(fruits)
 
 fruits.discard("mango") #remove items
 print(fruits)
+
+# ----- Dictionaries -----
+print("\n-- DICTIONARIES --\n")
+
+fruit_prices = {"apple": 1, "banana": 1, "cherry": 2}
+print(fruit_prices)
+print(fruit_prices["apple"])
+
+fruit_prices["apple"] = 3
+print(fruit_prices)
